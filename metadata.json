@@ -1,7 +1,7 @@
 {
   "name": "Wrapped GoldBrix",
   "symbol": "wGBX",
-  "description": "GoldBrix (GBX) on Solana, backed 1:1 by GBX in a public reserve. Issued by an independent custodian, not by the GoldBrix founder or network. Rules and redemption: github.com/Federationgbx/wgbx",
+  "description": "GBX mined and listed by an independent miner, not by the GoldBrix project. Wrapped 1:1 on Solana, backed by GBX in a public reserve. The original project is at goldbrix.app: mine GBX or create your own memecoin there. Rules: github.com/Federationgbx/wgbx",
   "image": "https://raw.githubusercontent.com/Federationgbx/wgbx/main/logo.png",
   "external_url": "https://goldbrix.app",
   "website": "https://goldbrix.app",

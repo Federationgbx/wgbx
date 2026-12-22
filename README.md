@@ -1,17 +1,22 @@
 # Wrapped GoldBrix (wGBX)
 
-wGBX is GoldBrix (GBX) on Solana. Every wGBX is backed by one GBX held at a public reserve address.
+wGBX is GBX mined by an independent miner, then wrapped and listed on Solana. **It is not the GoldBrix project.** The miner has no role in the project.
 
-The wrap is custodial. It is run by an independent custodian, who holds the reserve and the issuing key. It is not issued by the GoldBrix network.
+## The original project: GoldBrix
 
-## The GoldBrix project
+GoldBrix is an open proof-of-work network created by Gideon Brick. Anyone can take part, without permission or sign-up:
 
-GoldBrix was created by its founder, Gideon Brick. The founder and the network do not issue wGBX and do not hold its reserve.
+- **Mine GBX** or run a node: [how to join](https://goldbrix.app/v3/join.html)
+- **Create your own memecoin** on the GoldBrix chain: [launch page](https://goldbrix.app/v3/launch.html)
+- **Get the app:** [goldbrix.app](https://goldbrix.app) or the [Android download](https://goldbrix.app/get/index.html)
+- **Source code:** [goldbrix-core](https://github.com/GOLDBRIX-GBX/goldbrix-core)
+- **On X:** [Gideon Brick](https://x.com/GideonBrick), the founder, and [GBX Community](https://x.com/GBX_Community)
 
-- [GoldBrix app](https://goldbrix.app)
-- [GoldBrix source code](https://github.com/GOLDBRIX-GBX/goldbrix-core)
-- [Gideon Brick on X](https://x.com/GideonBrick)
-- [GBX Community on X](https://x.com/GBX_Community)
+The founder and the network do not issue wGBX and do not hold its reserve.
+
+## What wGBX is
+
+Every wGBX is backed by one GBX held at a public reserve address. The wrap is custodial: the miner is the custodian, who holds the reserve and the issuing key.
 
 ## Addresses
 
