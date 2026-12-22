@@ -1,24 +1,32 @@
 {
   "name": "Wrapped GoldBrix",
   "symbol": "wGBX",
-  "description": "1:1 custodial wrap of GoldBrix (GBX) on Solana. GBX: an autonomous, ownerless Proof-of-Work network (SHA-256d) with a built-in token launchpad. No company. No CEO. No admin key. Max supply 15,000,000 GBX. This wrap is not issued by the network; it is operated by an independent custodian. GBX reserve: bn1qf9c63jx0p5nm775zcjcwwsyps8tmsjedlmt2pl. Redeem: burn wGBX with memo = your GBX address. Proof of reserve and rules: github.com/Federationgbx/wgbx",
+  "description": "1:1 custodial wrap of GoldBrix (GBX) on Solana. GBX: an autonomous, ownerless Proof-of-Work network (SHA-256d) with a built-in token launchpad. No company. No CEO. No admin key. Max supply 15,000,000 GBX. This wrap is not issued by the network; it is operated by an independent custodian, who holds the wGBX issuing key. GBX reserve: bn1qf9c63jx0p5nm775zcjcwwsyps8tmsjedlmt2pl. Redeem: burn wGBX with memo = your GBX address. Proof of reserve and rules: github.com/Federationgbx/wgbx",
   "image": "https://raw.githubusercontent.com/Federationgbx/wgbx/main/logo.png",
   "external_url": "https://goldbrix.app",
+  "website": "https://goldbrix.app",
+  "twitter": "https://x.com/GideonBrick",
+  "extensions": {
+    "website": "https://goldbrix.app",
+    "twitter": "https://x.com/GideonBrick",
+    "github": "https://github.com/GOLDBRIX-GBX/goldbrix-core"
+  },
   "properties": {
     "wrap_type": "custodial",
     "backing": "1:1 native GBX",
     "gbx_reserve_address": "bn1qf9c63jx0p5nm775zcjcwwsyps8tmsjedlmt2pl",
+    "reserve_proof": "https://goldbrix.app/v3/explorer.html?q=bn1qf9c63jx0p5nm775zcjcwwsyps8tmsjedlmt2pl",
     "wrap_repo": "https://github.com/Federationgbx/wgbx"
   },
   "links": {
     "web_app": "https://goldbrix.app",
-    "explorer": "https://explorer.goldbrix.app",
+    "explorer": "https://goldbrix.app/v3/explorer.html",
     "core": "https://github.com/GOLDBRIX-GBX/goldbrix-core",
     "tools": "https://github.com/GOLDBRIX-GBX/goldbrix-tools",
     "gate_r": "https://github.com/GOLDBRIX-GBX/goldbrix-tools/blob/main/docs/GATE-R.md",
     "mining": "https://github.com/GOLDBRIX-GBX/goldbrix-tools/blob/main/docs/MINING.md",
-    "pool_stats": "https://goldbrix.app/pool-info",
     "version": "https://goldbrix.app/version.json",
+    "founder_x": "https://x.com/GideonBrick",
     "community_x": "https://x.com/GBX_Community"
   }
 }
